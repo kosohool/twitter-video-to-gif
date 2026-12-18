@@ -12,6 +12,24 @@ Convert a Twitter / X video into a GIF **right in your browser** — no signup, 
 
 It also turns X's "GIFs" — which X actually stores as MP4 videos — back into real `.gif` files.
 
+## Save a GIF from an X post
+
+X stores GIFs as short MP4 videos, so most download buttons hand you a video file, not an animation. The [Twitter GIF downloader](https://twittergif.com/twitter-gif-downloader) gives you both: the original MP4, or a real `.gif` built on your device.
+
+1. Copy the post link (Share → Copy link) and paste it in.
+
+   ![Paste the X post link](images/1-paste-link.png)
+
+2. Pick **Download MP4** for the original file, or **Convert to .gif** for an animation that plays anywhere.
+
+   ![Choose the MP4 or a .gif](images/2-mp4-or-gif.png)
+
+3. The GIF shows a preview and its size before you save it.
+
+   ![The GIF is ready, with its file size](images/3-gif-ready.png)
+
+On a phone, press and hold the GIF and tap **Save to Photos** (iPhone), or tap **Download .gif** (Android).
+
 ## How it works (and why nothing is uploaded)
 
 ```
@@ -43,9 +61,21 @@ ffmpeg -ss 0 -t 5 -i input.mp4 \
 
 Typical size: a 5-second clip at 480px / 15 fps comes out around 2–3 MB.
 
+## How big will the GIF be?
+
+We converted 50 public X posts to check. The same clip is 10 to 15 times bigger as a GIF than as the MP4 X stores:
+
+![The same clip is 10 to 15 times bigger as a GIF](images/mp4-vs-gif-size.png)
+
+Length matters most. The X app takes GIFs up to 5 MB and the website up to 15 MB, so keep clips short if you plan to post them back:
+
+![Longer clips make much bigger GIFs](images/4-size-by-length.png)
+
+If the place you're posting to plays video, the MP4 is the better file: smaller, sharper, and it keeps the sound.
+
 ## Free and paid
 
-The free plan converts up to 5 clips a day (10 seconds max, 480px, 15 fps) with a small watermark in the corner. A one-time GIF Pack or Pro plan removes the watermark and unlocks longer, sharper GIFs — see [pricing](https://twittergif.com/#pricing).
+Saving the original MP4 is always free. The free plan converts up to 5 clips a day (30 seconds max, 480px, 15 fps) with a small watermark in the corner. A one-time GIF Pack or Pro plan removes the watermark and unlocks longer, sharper GIFs — see [pricing](https://twittergif.com/#pricing).
 
 ## Feedback
 
